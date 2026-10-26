@@ -174,7 +174,104 @@ window.COURSE = {
         "es": "Instala el tidyverse: install.packages(\"tidyverse\"). Al empezar crearemos el proyecto sesion02.",
         "en": "Install the tidyverse: install.packages(\"tidyverse\"). We start by creating the project session02."
       },
-      "materials": []
+      "materials": [
+        {
+          "name": "S02_Guia_Ordenar_y_graficar.pdf",
+          "file": "materials/session02/S02_Guia_Ordenar_y_graficar.pdf",
+          "lang": "es",
+          "kind": "handout",
+          "note": {
+            "es": "Guía de la clase: explicaciones, pasos y ejercicios",
+            "en": "Class handout: explanations, steps and exercises"
+          }
+        },
+        {
+          "name": "S02_Handout_Wrangling_and_plotting.pdf",
+          "file": "materials/session02/S02_Handout_Wrangling_and_plotting.pdf",
+          "lang": "en",
+          "kind": "handout",
+          "note": {
+            "es": "Guía de la clase: explicaciones, pasos y ejercicios",
+            "en": "Class handout: explanations, steps and exercises"
+          }
+        },
+        {
+          "name": "sesion02_ordenar_y_graficar.R",
+          "file": "materials/session02/sesion02_ordenar_y_graficar.R",
+          "lang": "es",
+          "kind": "script",
+          "note": {
+            "es": "Guárdalo en la carpeta 2.Scripts/",
+            "en": "Save it in your 2.Scripts/ folder"
+          }
+        },
+        {
+          "name": "session02_wrangling_and_plotting.R",
+          "file": "materials/session02/session02_wrangling_and_plotting.R",
+          "lang": "en",
+          "kind": "script",
+          "note": {
+            "es": "Guárdalo en la carpeta 2.Scripts/",
+            "en": "Save it in your 2.Scripts/ folder"
+          }
+        },
+        {
+          "name": "survey_points.csv",
+          "file": "materials/session02/survey_points.csv",
+          "kind": "data",
+          "note": {
+            "es": "Guárdalo en la carpeta 1.Data/ del proyecto",
+            "en": "Save it in your project's 1.Data/ folder"
+          }
+        },
+        {
+          "name": "bird_counts_wide.csv",
+          "file": "materials/session02/bird_counts_wide.csv",
+          "kind": "data",
+          "note": {
+            "es": "Guárdalo en la carpeta 1.Data/ del proyecto",
+            "en": "Save it in your project's 1.Data/ folder"
+          }
+        },
+        {
+          "name": "species_traits.csv",
+          "file": "materials/session02/species_traits.csv",
+          "kind": "data",
+          "note": {
+            "es": "Guárdalo en la carpeta 1.Data/ del proyecto",
+            "en": "Save it in your project's 1.Data/ folder"
+          }
+        },
+        {
+          "name": "landcover_classes.csv",
+          "file": "materials/session02/landcover_classes.csv",
+          "kind": "data",
+          "note": {
+            "es": "Guárdalo en la carpeta 1.Data/ del proyecto",
+            "en": "Save it in your project's 1.Data/ folder"
+          }
+        },
+        {
+          "name": "sesion02_soluciones.R",
+          "file": "materials/session02/sesion02_soluciones.R",
+          "lang": "es",
+          "kind": "solutions",
+          "note": {
+            "es": "Intenta los ejercicios antes de mirar",
+            "en": "Try the exercises before looking"
+          }
+        },
+        {
+          "name": "session02_solutions.R",
+          "file": "materials/session02/session02_solutions.R",
+          "lang": "en",
+          "kind": "solutions",
+          "note": {
+            "es": "Intenta los ejercicios antes de mirar",
+            "en": "Try the exercises before looking"
+          }
+        }
+      ]
     },
     {
       "title": {
