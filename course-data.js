@@ -283,21 +283,23 @@ window.COURSE = {
         "gis"
       ],
       "summary": {
-        "es": "Sesión práctica de 2 horas solo con QGIS: ortofotos y mapas base por WMS, descarga de datos oficiales de Baleares y creación de capas vectoriales y rásteres.",
-        "en": "A 2-hour, QGIS-only practical: orthophotos and basemaps through WMS, downloading official Balearic data, and creating vector and raster layers."
+        "es": "Sesión práctica de 2 horas solo con QGIS: ortofotos y mapas base por WMS, descarga de datos oficiales de Baleares, creación de capas vectoriales y rásteres, y un mapa final con leyenda, escala y norte.",
+        "en": "A 2-hour, QGIS-only practical: orthophotos and basemaps through WMS, downloading official Balearic data, creating vector and raster layers, and a final map with legend, scale bar and north arrow."
       },
       "goals": {
         "es": [
           "Añadir ortofotos actuales e históricas y mapas base por WMS",
           "Descargar datos de IDEIB, CNIG y MITECO",
           "Crear capas vectoriales y digitalizar sobre la ortofoto",
-          "Crear rásteres: MDT, pendiente, sombreado y rasterizado"
+          "Crear rásteres: MDT, pendiente, sombreado y rasterizado",
+          "Mapa final con leyenda, escala y flecha del norte"
         ],
         "en": [
           "Add current and historical orthophotos and basemaps through WMS",
           "Download data from IDEIB, CNIG and MITECO",
           "Create vector layers and digitise over the orthophoto",
-          "Create rasters: DEM, slope, hillshade and rasterising"
+          "Create rasters: DEM, slope, hillshade and rasterising",
+          "Final map with legend, scale bar and north arrow"
         ]
       },
       "prep": {
