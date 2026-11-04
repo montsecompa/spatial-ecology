@@ -275,34 +275,34 @@ window.COURSE = {
     },
     {
       "title": {
-        "es": "Fundamentos de estadística para ecólogos",
-        "en": "Statistics foundations for ecologists"
+        "es": "QGIS en Baleares: datos, WMS, vectorial y ráster",
+        "en": "QGIS in the Balearic Islands: data, WMS, vector and raster"
       },
       "date": "",
       "tracks": [
-        "stat"
+        "gis"
       ],
       "summary": {
-        "es": "Describir datos, intervalos de confianza y el modelo lineal como hilo común de la prueba t, el ANOVA y la regresión.",
-        "en": "Describing data, confidence intervals, and the linear model as the common thread behind t-tests, ANOVA and regression."
+        "es": "Sesión práctica de 2 horas solo con QGIS: ortofotos y mapas base por WMS, descarga de datos oficiales de Baleares y creación de capas vectoriales y rásteres.",
+        "en": "A 2-hour, QGIS-only practical: orthophotos and basemaps through WMS, downloading official Balearic data, and creating vector and raster layers."
       },
       "goals": {
         "es": [
-          "Distinguir desviación típica y error típico",
-          "Intervalos de confianza con t y bootstrap",
-          "Ajustar e interpretar modelos lineales",
-          "Comprobar los supuestos con los residuos"
+          "Añadir ortofotos actuales e históricas y mapas base por WMS",
+          "Descargar datos de IDEIB, CNIG y MITECO",
+          "Crear capas vectoriales y digitalizar sobre la ortofoto",
+          "Crear rásteres: MDT, pendiente, sombreado y rasterizado"
         ],
         "en": [
-          "Tell the standard deviation from the standard error",
-          "Confidence intervals with t and bootstrap",
-          "Fit and interpret linear models",
-          "Check assumptions with residuals"
+          "Add current and historical orthophotos and basemaps through WMS",
+          "Download data from IDEIB, CNIG and MITECO",
+          "Create vector layers and digitise over the orthophoto",
+          "Create rasters: DEM, slope, hillshade and rasterising"
         ]
       },
       "prep": {
-        "es": "Repasa el script de la sesión 2; usamos los mismos datos.",
-        "en": "Revise the Session 2 script; we reuse the same data."
+        "es": "Trae el portátil con QGIS (LTR) instalado y conexión a internet. Un ratón ayuda mucho para digitalizar.",
+        "en": "Bring your laptop with QGIS (LTR) installed and an internet connection. A mouse helps a lot for digitising."
       },
       "materials": []
     },
