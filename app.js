@@ -58,16 +58,13 @@
     var open = '<a href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(m.name) + "</a>";
     var dl = isLink ? "" : '<a class="btn small" href="' + esc(href) + '" download="' + esc(m.name) + '">' + UI[lang].download + "</a>";
     var note = L(m.note);
-    var lg = m.lang ? '<span class="lg">' + m.lang.toUpperCase() + "</span>" : "";
-    return '<li class="mat"><span class="kind">' + esc(kind) + lg + '</span><span class="ext">' + esc(ext) + '</span><span class="nm">' + open +
+    return '<li class="mat"><span class="kind">' + esc(kind) + '</span><span class="ext">' + esc(ext) + '</span><span class="nm">' + open +
       (note ? '<br><span class="hint">' + esc(note) + "</span>" : "") + "</span>" + dl + "</li>";
   }
 
   function weekHTML(w, i, nextI) {
     var u = UI[lang], tracks = w.tracks || [], goals = L(w.goals) || [], prep = L(w.prep);
-    // Show both languages: current language first, then the other one (each tagged ES / EN)
-    var mats = (w.materials || []).filter(function (m) { return !m.lang || m.lang === lang; })
-      .concat((w.materials || []).filter(function (m) { return m.lang && m.lang !== lang; }));
+    var mats = (w.materials || []).filter(function (m) { return !m.lang || m.lang === lang; });
     var chips = '<div class="chips">' + (i === nextI ? '<span class="chip now">' + u.next + "</span>" : "") +
       tracks.map(function (t) { return '<span class="chip ' + t + '">' + esc(u.tracks[t] || t) + "</span>"; }).join("") + "</div>";
     var body = "<h3>" + esc(L(w.title)) + "</h3>" + chips + (L(w.summary) ? '<p class="summary">' + esc(L(w.summary)) + "</p>" : "") +
