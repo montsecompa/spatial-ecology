@@ -306,7 +306,28 @@ window.COURSE = {
         "es": "Trae el portátil con QGIS (LTR) instalado y conexión a internet. Un ratón ayuda mucho para digitalizar.",
         "en": "Bring your laptop with QGIS (LTR) installed and an internet connection. A mouse helps a lot for digitising."
       },
-      "materials": []
+      "materials": [
+        {
+          "name": "S03_Guia_QGIS_Baleares.pdf",
+          "file": "materials/session03/S03_Guia_QGIS_Baleares.pdf",
+          "lang": "es",
+          "kind": "handout",
+          "note": {
+            "es": "Guía de la clase: explicaciones, pasos y ejercicios",
+            "en": "Class handout: explanations, steps and exercises"
+          }
+        },
+        {
+          "name": "S03_Handout_QGIS_Balearic_Islands.pdf",
+          "file": "materials/session03/S03_Handout_QGIS_Balearic_Islands.pdf",
+          "lang": "en",
+          "kind": "handout",
+          "note": {
+            "es": "Guía de la clase: explicaciones, pasos y ejercicios",
+            "en": "Class handout: explanations, steps and exercises"
+          }
+        }
+      ]
     },
     {
       "title": {
